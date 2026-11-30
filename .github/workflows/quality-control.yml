@@ -70,4 +70,4 @@ jobs:
         run: npx install-electron
 
       - name: Run tests
-        run: xvfb-run --auto-servernum -- npx mocha
+        run: xvfb-run --auto-servernum -- npm run test
